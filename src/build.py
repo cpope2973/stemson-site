@@ -6,7 +6,7 @@ SRC = pathlib.Path(__file__).parent
 ROOT = SRC.parent
 r = lambda n: (SRC / n).read_text()
 
-SITE = "https://cpope2973.github.io/stemson/"
+SITE = "https://cpope2973.github.io/stemson-site/"
 EMAIL = "hello@stemson.works"
 
 NAV = [("vertex.html", "Vertex Framework"), ("services.html", "Services"),

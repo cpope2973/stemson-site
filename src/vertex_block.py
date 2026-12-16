@@ -64,19 +64,16 @@ stages = '''<section id="maturity" class="dark">
 rhythm = '''<section id="rhythm">
   <div class="wrap">
     <div class="section-head reveal">
-      <div><div class="eyebrow">How an engagement runs</div><h2 style="margin-top:16px">Architect. Execute. Converge. One offer for each.</h2></div>
-      <p>Every engagement follows the same three phases. Each Stemson offer is built around one of them, so you can start small and go only as far as the evidence says is worth it.</p>
+      <div><div class="eyebrow">How an engagement runs</div><h2 style="margin-top:16px">Architect. Execute. Converge.</h2></div>
+      <p>Every engagement moves through the same three phases. Our three offers map onto them, so you can start small and go only as far as the evidence says is worth it.</p>
     </div>
-    <div class="lifecycle reveal">
-      <div class="phase now"><div class="dot">i</div><h3>Architect</h3>
-        <div class="goes"><b>Discover · Blueprint · Activate</b>Establish where you are on the maturity curve, what's blocking the next stage, and what success will be measured against, before anything is scoped.</div>
-        <div class="we"><b>Stemson Sounding</b>The Vertex Diagnostic. A fixed-fee read in under two weeks, ending in a clear recommendation and an engagement-ready roadmap.</div></div>
-      <div class="phase"><div class="dot">ii</div><h3>Execute</h3>
-        <div class="goes"><b>Automate · Perform · Evolve</b>Deliver at pace, governed from day one. Every stage has a defined output. Every service and every AI asset has a named owner.</div>
-        <div class="we"><b>Stemson Refit</b>Senior, hands-on leadership that lands the change through the three practices, alongside your team and partners.</div></div>
-      <div class="phase"><div class="dot">iii</div><h3>Converge</h3>
-        <div class="goes"><b>Align · Orchestrate</b>Stay engaged beyond go-live until the value is evidenced, reported at board level and still improving.</div>
-        <div class="we"><b>Stemson Helm</b>Ongoing senior counsel to the CEO, CIO and board, with value tracking and a governance rhythm that outlasts the programme.</div></div>
+    <div class="rhythm reveal">
+      <div class="ph"><span class="dot">i</span><h3>Architect</h3><b>Discover · Blueprint · Activate</b><p>Where you are on the maturity curve, what's blocking the next stage, and what success will be measured against.</p></div>
+      <div class="ph"><span class="dot">ii</span><h3>Execute</h3><b>Automate · Perform · Evolve</b><p>Delivery at pace, governed from day one. Every stage has an output and every service an owner.</p></div>
+      <div class="ph"><span class="dot">iii</span><h3>Converge</h3><b>Align · Orchestrate</b><p>Engaged beyond go-live until the value is evidenced, reported to the board and still improving.</p></div>
+      <a class="off s" href="services.html#offers"><span>01 · Diagnose</span><b>Stemson Sounding</b><em>The Vertex Diagnostic. A fixed-fee read in under two weeks, with a clear recommendation and a roadmap.</em></a>
+      <a class="off h" href="services.html#offers"><span>02 · Advise</span><b>Stemson Helm</b><em>Senior counsel to the CEO, CIO and board while your team and partners deliver, and the governance rhythm that keeps value coming after go-live.</em></a>
+      <a class="off r" href="services.html#offers"><span>03 · Lead the change</span><b>Stemson Refit</b><em>When you want us to run it: senior, hands-on leadership that lands the change through the three practices.</em></a>
     </div>
   </div>
 </section>'''
@@ -108,7 +105,7 @@ offers_v = (r("old_offers.html")
     .replace('<div class="what">Transformation health check</div>', '<div class="what">The Vertex Diagnostic · Architect</div>')
     .replace("<p>In under two weeks we tell you why the value isn't landing, and what to change first.</p>",
              "<p>In under two weeks we place you on the Vertex maturity curve, find the gaps in execution, data and AI governance, and tell you what to change first.</p>")
-    .replace('<div class="what">Monthly advisory retainer</div>', '<div class="what">Senior advisory retainer · Converge</div>')
+    .replace('<div class="what">Monthly advisory retainer</div>', '<div class="what">Senior advisory retainer · Execute &amp; Converge</div>')
     .replace('<div class="what">Transformation leadership</div>', '<div class="what">Transformation leadership · Execute</div>')
     .replace("<p>Senior, hands-on leadership that lands the change: interim and fractional leadership, adoption and ownership, and a partner reset where it's needed.</p>",
              "<p>Senior, hands-on leadership that lands the change through the Vertex practices: Execution Excellence, Data Integrity and AI Control, with interim leadership and a partner reset where it's needed.</p>")
@@ -128,9 +125,9 @@ framework_band = '''<section id="framework" class="alt">
     </div>
     <div class="stack reveal">
       <div class="stack-offers">
-        <a href="services.html#offers"><span>Architect</span><b>Sounding</b><small>Diagnose</small></a>
-        <a href="services.html#offers"><span>Execute</span><b>Refit</b><small>Lead the change</small></a>
-        <a href="services.html#offers"><span>Converge</span><b>Helm</b><small>Advise and govern</small></a>
+        <a href="services.html#offers"><span>Architect</span><b>Sounding</b><small>Diagnose: where you are and what to change first</small></a>
+        <a href="services.html#offers"><span>Execute &amp; Converge</span><b>Helm</b><small>Advise: senior counsel while you steer, and beyond go-live</small></a>
+        <a href="services.html#offers"><span>Execute</span><b>Refit</b><small>Lead the change: we run the transformation with you</small></a>
       </div>
       <a class="stack-base" href="vertex.html">
         <div><span class="eyebrow">The Vertex Framework™</span><b>Execution Excellence · Data Integrity · AI Control</b></div>

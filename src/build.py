@@ -9,13 +9,13 @@ r = lambda n: (SRC / n).read_text()
 SITE = "https://cpope2973.github.io/stemson/"
 EMAIL = "hello@stemson.works"
 
-NAV = [("approach.html", "Approach"), ("services.html", "Services"),
+NAV = [("vertex.html", "Vertex Framework"), ("services.html", "Services"),
        ("gcc.html", "GCC &amp; Middle East"), ("proof.html", "Proof"),
        ("about.html", "About"), ("insights.html", "Insights")]
 
 # old single-page anchors -> new pages
-LINKMAP = {'href="#offers"': 'href="services.html#offers"', 'href="#insight"': 'href="approach.html#insight"',
-           'href="#approach"': 'href="approach.html#approach"', 'href="#proof"': 'href="proof.html"',
+LINKMAP = {'href="#offers"': 'href="services.html#offers"', 'href="#insight"': 'href="vertex.html#insight"',
+           'href="#approach"': 'href="vertex.html"', 'href="#proof"': 'href="proof.html"',
            'href="#people"': 'href="about.html#people"', 'href="#why"': 'href="about.html#why"',
            'href="#problem"': 'href="index.html#problem"', 'href="#contact"': 'href="contact.html"',
            'href="index.html#start"': 'href="services.html#offers"'}
@@ -57,12 +57,12 @@ FOOTER = f'''<footer>
         <div class="tagline">We've sat in the chair.</div>
       </div>
       <div class="foot-links">
-        <ul><h5>Stemson</h5><li><a href="approach.html">Approach</a></li><li><a href="services.html">Services</a></li><li><a href="proof.html">Proof</a></li><li><a href="about.html">About</a></li></ul>
+        <ul><h5>Stemson</h5><li><a href="vertex.html">Vertex Framework™</a></li><li><a href="services.html">Services</a></li><li><a href="proof.html">Proof</a></li><li><a href="about.html">About</a></li></ul>
         <ul><h5>Where we work</h5><li><a href="index.html#regions">UK &amp; Europe</a></li><li><a href="gcc.html">GCC &amp; Middle East</a></li><li><a href="insights.html">Insights</a></li></ul>
         <ul><h5>Connect</h5><li><a href="partners.html">Partners</a></li><li><a href="giving-back.html">Giving back</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.linkedin.com/company/stemson" target="_blank" rel="noopener">LinkedIn</a></li></ul>
       </div>
     </div>
-    <div class="legal"><span>© 2027 Stemson. [Registered company details]</span><span>UK · EMEA · GCC</span></div>
+    <div class="legal"><span>© 2027 Stemson. [Registered company details] · Vertex Framework™ is a trademark of Stemson.</span><span>UK · EMEA · GCC</span></div>
   </div>
 </footer>'''
 
@@ -188,83 +188,9 @@ proof_strip = '''<section id="proof-strip">
   </div>
 </section>'''
 
-home = home_hero + r("old_problem.html") + regions + r("old_offers.html") + proof_strip + cta()
 
-# ------------------------------------------------------------------ APPROACH
-lifecycle = '''<section id="lifecycle" class="alt">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div><div class="eyebrow">Beyond go-live</div><h2 style="margin-top:16px">Go-live is where the value starts. Most programmes stop there.</h2></div>
-      <p>The usual model funds the deployment, celebrates the launch and moves the team on. The decisions nobody made along the way become the costs you pay for years. We stay engaged across the whole life of the change.</p>
-    </div>
-    <div class="lifecycle reveal">
-      <div class="phase"><div class="dot">i</div><h3>Before go-live</h3>
-        <div class="goes"><b>What usually happens</b>Success is defined as "live on time". Nobody writes down what the business should get, or who owns getting it.</div>
-        <div class="we"><b>What we do</b>Agree the outcomes and how they'll be measured, name the owner, and make sure the operating model is funded alongside the build.</div></div>
-      <div class="phase now"><div class="dot">ii</div><h3>At go-live</h3>
-        <div class="goes"><b>What usually happens</b>The programme closes, the partner rolls off and the people who understood the design go with them.</div>
-        <div class="we"><b>What we do</b>Hand over to a team that can run it, with adoption, ownership and decision rights in place, not just a support contract.</div></div>
-      <div class="phase"><div class="dot">iii</div><h3>After go-live</h3>
-        <div class="goes"><b>What usually happens</b>The board asks what it got and receives a slide of adoption metrics. Benefits are promised, never checked.</div>
-        <div class="we"><b>What we do</b>Track benefits against the original case, report them at board level, and keep improving until the value is visible.</div></div>
-    </div>
-  </div>
-</section>'''
-
-stages = '''<section id="maturity" class="dark">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div><div class="eyebrow">Where are you on the curve?</div><h2 style="margin-top:16px">Five stages. Be honest about which one you're in.</h2></div>
-      <p>Every platform journey runs the same way: from a working system to one that runs itself. A Sounding tells you honestly where you are, and what's blocking the next step.</p>
-    </div>
-    <div class="stages reveal">
-      <div class="stage"><div class="bh"><div class="bar"></div></div><span class="n">01</span><h4>Live</h4><p>The platform works. Old workarounds and spreadsheets still sit alongside it.</p></div>
-      <div class="stage"><div class="bh"><div class="bar"></div></div><span class="n">02</span><h4>Joined up</h4><p>One front door for IT, HR, finance and facilities, with work handed off cleanly between them.</p></div>
-      <div class="stage"><div class="bh"><div class="bar"></div></div><span class="n">03</span><h4>Owned</h4><p>Every service has a named owner, a measure of performance and someone accountable for the result.</p></div>
-      <div class="stage"><div class="bh"><div class="bar"></div></div><span class="n">04</span><h4>Intelligent</h4><p>AI triages, routes and summarises at scale, under governance the board can see.</p></div>
-      <div class="stage"><div class="bh"><div class="bar"></div></div><span class="n">05</span><h4>Self-running</h4><p>Agents handle routine work end to end. People focus on the exceptions and the decisions.</p></div>
-    </div>
-    <div class="stages-axis reveal"><span>A working system</span><span>A transformation</span></div>
-  </div>
-</section>'''
-
-blockers = '''<section id="blockers">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div><div class="eyebrow">What blocks the next stage</div><h2 style="margin-top:16px">It's rarely the technology. It's usually one of three things.</h2></div>
-      <p>Skip any of these and the next investment, especially in AI, scales the problem rather than the value.</p>
-    </div>
-    <div class="cards c3 reveal">
-      <div class="card"><div class="ic"><svg width="44" height="44"><use href="#i-ownership"/></svg></div><h3>Nobody owns the service layer</h3><p>IT owns the technology. Operations owns the outcomes. Nobody owns the layer in between, where the design decisions and the accountability actually sit.</p><div class="foot">We give it a name and a measure.</div></div>
-      <div class="card"><div class="ic"><svg width="44" height="44"><use href="#i-governance"/></svg></div><h3>Data you can't trust</h3><p>Incomplete records, stale knowledge and case data built on workarounds. Put AI on top and it gives the wrong answer faster than anyone can correct it.</p><div class="foot">We tell you if it's fit for the next stage.</div></div>
-      <div class="card"><div class="ic"><svg width="44" height="44"><use href="#i-board"/></svg></div><h3>AI you can't defend</h3><p>Most organisations can tell you what AI they run. Few can show who owns it, what it decides and how it's checked. Regulators and boards are starting to ask.</p><div class="foot">We put the governance in before the audit.</div></div>
-    </div>
-  </div>
-</section>'''
-
-approach = (hero("Our approach", 'Change how you run, <em class="brass">not just what you run.</em>',
-                 "We look at your change the way a leader who owns the outcome would: people and operating model first, technology last. Then we stay long enough to prove the value landed.")
-            + r("old_insight.html") + r("old_approach.html") + lifecycle + stages + blockers + cta())
-
-# ------------------------------------------------------------------ SERVICES
-focus = '''<section id="focus" class="alt">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div><div class="eyebrow">Focused Soundings</div><h2 style="margin-top:16px">Got a specific question? Point the Sounding at it.</h2></div>
-      <p>Same method, same fixed fee, same senior people, aimed at the question that's keeping you up. Each one ends with a clear recommendation and a plan for the next step.</p>
-    </div>
-    <div class="cards c4 reveal">
-      <div class="card"><div class="k">Replace or fix</div><h3>Is the platform the problem?</h3><p>Before you sign a renewal or a replacement business case.</p><ul><li>What's really driving cost and frustration</li><li>What fixing it would take</li><li>An answer the board can act on</li></ul></div>
-      <div class="card"><div class="k">AI governance</div><h3>Your AI is live. Can you defend it?</h3><p>For organisations already running AI, or about to.</p><ul><li>What's running, and who owns it</li><li>Gaps against the rules that apply to you</li><li>The controls to put in first</li></ul></div>
-      <div class="card"><div class="k">Data foundation</div><h3>Is your data fit for what's next?</h3><p>Before you invest in AI or automation.</p><ul><li>A plain fit-or-not verdict</li><li>The records and knowledge that need work</li><li>Who should own them</li></ul></div>
-      <div class="card"><div class="k">Partners &amp; spend</div><h3>Are you paying for effort or outcomes?</h3><p>When partner costs climb and delivery doesn't.</p><ul><li>Where the money is actually going</li><li>How the commercial model rewards activity</li><li>A reset that holds partners to results</li></ul></div>
-    </div>
-  </div>
-</section>'''
-services = (hero("Services", 'Diagnose. Advise. <em class="brass">Lead the change.</em>',
-                 "Three ways to work with us, in the order most clients use them. Start small with a Sounding, and go further only when the evidence says it's worth it.")
-            + r("old_offers.html").replace('<section class="offers" id="offers">', '<section class="offers" id="offers" style="padding-top:96px">')
-            + focus + r("old_who.html") + cta())
+exec((SRC / "vertex_block.py").read_text())
+home = home_hero + r("old_problem.html") + framework_band + regions + offers_v + proof_strip + cta()
 
 # ------------------------------------------------------------------ GCC
 gcc_stats = '''<section class="stat-band">
@@ -322,14 +248,15 @@ gcc_qs = '''<section id="ai-questions" class="dark">
       <li><h4>Could you show a regulator today?</h4><p>Policies on paper aren't evidence. An inventory, assessments and an audit trail are.</p></li>
       <li><h4>Who's watching it after go-live?</h4><p>Governance has to run for the life of the AI, with regular reporting, not just a sign-off at launch.</p></li>
     </ol>
+    <a class="link-more reveal" href="vertex.html#practices" style="color:var(--brass-light)">How AI Control works →</a>
   </div>
 </section>'''
 
 gcc_sectors = '''<section id="sectors">
   <div class="wrap">
     <div class="section-head reveal">
-      <div><div class="eyebrow">Who we work with in the region</div><h2 style="margin-top:16px">Built for the organisations carrying the ambition.</h2></div>
-      <p>The same approach, adapted to the realities of each sector: its regulators, its operational technology and its procurement culture.</p>
+      <div><div class="eyebrow">Operational Intelligence</div><h2 style="margin-top:16px">Built for the organisations carrying the ambition.</h2></div>
+      <p>The Vertex Framework™, configured for the realities of each sector: its regulators, its operational technology and its procurement culture.</p>
     </div>
     <div class="cards c3 reveal">
       <div class="card"><div class="k">Government &amp; smart infrastructure</div><h3>Citizen services that join up</h3><p>Digital government and connected infrastructure programmes that need services, data and IoT to work as one, with data sovereignty built in from day one.</p></div>
@@ -346,6 +273,7 @@ gcc_how = '''<section id="how-gcc" class="alt">
     <div class="prose reveal">
       <p><strong>Senior people, in the room.</strong> The people who scope the work do the work. No pyramid, no juniors learning on your programme.</p>
       <p><strong>Independent of the build.</strong> We lead and advise. We don't compete for the implementation, so our advice is on your side, and we work alongside your systems integrator and regional partners rather than against them.</p>
+      <p><strong>One governed method.</strong> Every engagement runs on the Vertex Framework™, designed for the scale and regulatory pressure of GCC enterprise.</p>
       <p><strong>Outcomes agreed up front.</strong> Before anything is scoped, you'll know what success looks like and how it'll be measured. No deferred definitions.</p>
       <p><strong>Honest, even when it's awkward.</strong> We'll tell you what's achievable and what isn't. If there's a better path than the one you're on, we'll say so.</p>
     </div>
@@ -353,10 +281,10 @@ gcc_how = '''<section id="how-gcc" class="alt">
 </section>'''
 
 gcc = (hero("GCC &amp; the Middle East", 'Big ambition. <em class="brass">Real accountability.</em>',
-            "Across the Gulf, national transformation agendas are moving faster than the delivery models meant to land them. Platforms are bought, programmes go live, and the value stalls. We help leaders close the gap between what was promised and what the organisation actually gets.",
+            "Across the Gulf, national transformation agendas are moving faster than the delivery models meant to land them. Platforms are bought, programmes go live, and the value stalls. We help leaders close the gap between what was promised and what the organisation actually gets, using the Vertex Framework™, built for GCC enterprise scale.",
             '<div class="ctas" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:34px"><a class="btn btn-brass" href="contact.html">Talk to us <span class="arrow">→</span></a><a class="btn btn-ghost" href="#regulation">The regulatory picture</a></div>')
-       + gcc_stats + gcc_gap + gcc_regs + gcc_qs + gcc_sectors + gcc_how
-       + cta("Start with a Sounding", "Find out where your programme really stands, in under two weeks.",
+       + gcc_stats + gcc_regs + gcc_qs + gcc_sectors + gcc_how
+       + cta("Start with a Sounding", "Find out where you sit on the Vertex maturity curve, in under two weeks.",
              "A fixed-fee read on ownership, data and AI governance, and what to change first. Senior people, a clear recommendation, whether or not you work with us afterwards."))
 
 # ------------------------------------------------------------------ PROOF
@@ -415,7 +343,7 @@ partners_body = body_of("partners").replace(
 PAGES = [
     ("index.html", "Stemson — We've sat in the chair",
      "Stemson turns technology investment into business outcomes that are adopted, owned and run well. Transformation leadership and C-suite advisory across the UK, EMEA and the GCC.", home),
-    ("approach.html", "Our approach — Stemson", "People and operating model first, technology last, and engaged beyond go-live until the value is visible.", approach),
+    ("vertex.html", "The Vertex Framework™ — Stemson", "The Vertex Framework™: Stemson's governed method for turning technology investment into measurable outcomes. Three practices, a five-stage maturity model, and accountability beyond go-live.", vertex),
     ("services.html", "Services — Stemson", "Stemson Sounding, Helm and Refit: diagnose, advise and lead the change. Plus focused Soundings on AI governance, data and partner spend.", services),
     ("gcc.html", "GCC & Middle East — Stemson", "Transformation leadership for the Gulf: closing the gap between national ambition, AI and data regulation, and platform value.", gcc),
     ("proof.html", "Proof — Stemson", "Real stories from programmes we've led, owned and rescued.", proof),

@@ -1,0 +1,32 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-sounding" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 3v19"/><path d="M13 7h3M13 11h3M13 15h3M13 19h3"/><path class="hl" d="M13.5 22h5l1.5 6h-8z"/>
+    </symbol>
+    <symbol id="i-helm" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="16" cy="16" r="12"/><path class="hl" d="M16 6.5l3 9.5-3 9.5-3-9.5z"/><circle cx="16" cy="16" r="1"/>
+    </symbol>
+    <symbol id="i-refit" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 4.5a6 6 0 0 0-6.7 7.9L5 21.2a2.6 2.6 0 0 0 3.7 3.7l8.8-8.8a6 6 0 0 0 7.9-6.7l-3.6 3.6-3.3-.6-.6-3.3z"/><circle class="hl" cx="7.6" cy="22.4" r=".9"/>
+    </symbol>
+    <symbol id="i-ownership" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="11" r="4"/><path d="M4.5 26c0-4.4 3.4-8 7.5-8s7.5 3.6 7.5 8"/><circle class="hl" cx="22" cy="12" r="3.2"/><path class="hl" d="M20.5 18.4c.5-.1 1-.2 1.5-.2 3.4 0 6 2.9 6 6.6"/>
+    </symbol>
+    <symbol id="i-governance" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 4v23M10 27h12M6 8h20"/><path d="M8 8l-4 9h8z"/><path class="hl" d="M24 8l-4 9h8z"/><circle cx="16" cy="5" r="1"/>
+    </symbol>
+    <symbol id="i-change" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M25.5 13A10 10 0 0 0 7.2 10.5"/><path d="M6.5 5.5v5.2h5.2"/><path class="hl" d="M6.5 19a10 10 0 0 0 18.3 2.5"/><path class="hl" d="M25.5 26.5v-5.2h-5.2"/>
+    </symbol>
+    <symbol id="i-runcost" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 4v24h24"/><path class="hl" d="M8 9l6 6 4-3 8 9"/><path class="hl" d="M26 16v5h-5"/>
+    </symbol>
+    <symbol id="i-board" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 16s5-8.5 13-8.5S29 16 29 16s-5 8.5-13 8.5S3 16 3 16z"/><circle class="hl" cx="16" cy="16" r="4.2"/><circle cx="16" cy="16" r="1"/>
+    </symbol>
+    <symbol id="i-stem" viewBox="0 0 40 48" fill="none" stroke-linecap="round">
+      <path d="M7 45C7 28 15 13 34 3" stroke="currentColor" stroke-width="4.6"/>
+      <path d="M15 45C15 31 21 19 34 11.5" stroke="#B08D57" stroke-width="1.7"/>
+    </symbol>
+  </defs>
+</svg>

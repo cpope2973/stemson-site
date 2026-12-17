@@ -11,7 +11,7 @@ EMAIL = "hello@stemson.works"
 
 NAV = [("services.html", "Services"), ("vertex.html", "Vertex Framework"),
        ("gcc.html", "GCC &amp; Middle East"), ("proof.html", "Proof"),
-       ("about.html", "About"), ("insights.html", "Insights")]
+       ("insights.html", "Insights"), ("about.html", "About")]
 
 # old single-page anchors -> new pages
 LINKMAP = {'href="#offers"': 'href="services.html#offers"', 'href="#insight"': 'href="vertex.html#insight"',

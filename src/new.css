@@ -181,3 +181,7 @@
   .rhythm .off.h:hover{background:var(--navy-2)}
   .rhythm .off.r{grid-column:2/3}
   @media (max-width:980px){.rhythm{grid-template-columns:1fr}.rhythm .off.s,.rhythm .off.h,.rhythm .off.r{grid-column:auto}}
+
+  /* Home hero without the stat cards */
+  .hero:not(.page-hero){padding-bottom:104px}
+  @media (max-width:980px){.hero:not(.page-hero){padding-bottom:56px}}

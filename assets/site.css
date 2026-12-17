@@ -469,7 +469,7 @@
   .phase .we b{color:var(--brass)}
 
   /* Maturity stages */
-  .stages{display:grid;grid-template-columns:repeat(5,1fr);gap:0;align-items:end}
+  .stages{display:grid;grid-template-columns:repeat(5,1fr);gap:0;align-items:start}
   .stage{border-left:1px solid var(--line-dark);padding:0 22px 0 20px}
   .stage .bh{height:176px;display:flex;align-items:flex-end;margin-bottom:20px}
   .stage .bh .bar{width:100%;margin:0}

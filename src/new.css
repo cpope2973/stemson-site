@@ -162,24 +162,18 @@
   .stack-base:hover small{color:var(--brass-light)}
   @media (max-width:980px){.stack-offers{grid-template-columns:1fr}.stack-base{flex-direction:column;align-items:flex-start}.stack-base small{text-align:left}}
 
-  /* Vertex rhythm: phases with offers mapped beneath */
-  .rhythm{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 24px}
-  .rhythm .ph{border-top:1px solid var(--line);padding-top:22px}
-  .rhythm .ph .dot{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid var(--brass);border-radius:50%;font-family:var(--serif);font-style:italic;color:var(--brass);font-size:15px}
-  .rhythm .ph h3{font-size:26px;margin:16px 0 6px}
-  .rhythm .ph b{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--slate);font-weight:600;margin-bottom:10px}
-  .rhythm .ph p{font-size:15px;color:var(--slate)}
-  .rhythm .off{display:block;text-decoration:none;padding:22px 26px;background:var(--off);border-left:3px solid var(--brass);transition:background .2s}
+  /* Vertex rhythm: offers on top, phase detail beneath */
+  .rhythm{display:grid;grid-template-columns:repeat(3,1fr);gap:0 24px;border-top:1px solid var(--line);padding-top:32px}
+  .rhythm .off{display:block;text-decoration:none;padding:24px 26px;background:var(--off);border-left:3px solid var(--brass);transition:background .2s;margin-bottom:28px}
   .rhythm .off:hover{background:#E9E4DA}
   .rhythm .off span{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);font-weight:600}
-  .rhythm .off b{display:block;font-family:var(--serif);font-weight:500;font-size:24px;color:var(--navy);margin:6px 0}
+  .rhythm .off b{display:block;font-family:var(--serif);font-weight:500;font-size:26px;color:var(--navy);margin:6px 0 8px}
   .rhythm .off em{display:block;font-style:normal;font-size:15px;color:var(--text)}
-  .rhythm .off.s{grid-column:1/2;margin-top:12px}
-  .rhythm .off.h{grid-column:2/4;background:var(--navy);border-left-color:var(--brass-light)}
-  .rhythm .off.h b{color:var(--off)}.rhythm .off.h em{color:rgba(242,239,233,.78)}.rhythm .off.h span{color:var(--brass-light)}
-  .rhythm .off.h:hover{background:var(--navy-2)}
-  .rhythm .off.r{grid-column:2/3}
-  @media (max-width:980px){.rhythm{grid-template-columns:1fr}.rhythm .off.s,.rhythm .off.h,.rhythm .off.r{grid-column:auto}}
+  .rhythm .ph{padding:0 4px}
+  .rhythm .ph .dot{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid var(--brass);border-radius:50%;font-family:var(--serif);font-style:italic;color:var(--brass);font-size:15px;margin-bottom:14px}
+  .rhythm .ph b{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--slate);font-weight:600;margin-bottom:10px}
+  .rhythm .ph p{font-size:15px;color:var(--slate)}
+  @media (max-width:980px){.rhythm{grid-template-columns:1fr}.rhythm .ph{margin-bottom:24px}}
 
   /* Home hero without the stat cards */
   .hero:not(.page-hero){padding-bottom:104px}

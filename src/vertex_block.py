@@ -74,12 +74,12 @@ rhythm = '''<section id="rhythm">
       <p>Every engagement moves through the same three phases. Our three offers map onto them, so you can start small and go only as far as the evidence says is worth it.</p>
     </div>
     <div class="rhythm reveal">
-      <div class="ph"><span class="dot">i</span><h3>Architect</h3><b>Discover · Blueprint · Activate</b><p>Where you are on the maturity curve, what's blocking the next stage, and what success will be measured against.</p></div>
-      <div class="ph"><span class="dot">ii</span><h3>Execute</h3><b>Automate · Perform · Evolve</b><p>Delivery at pace, governed from day one. Every stage has an output and every service an owner.</p></div>
-      <div class="ph"><span class="dot">iii</span><h3>Converge</h3><b>Align · Orchestrate</b><p>Engaged beyond go-live until the value is evidenced, reported to the board and still improving.</p></div>
-      <a class="off s" href="services.html#offers"><span>01 · Diagnose</span><b>Sounding</b><em>The Vertex Diagnostic. A fixed-fee read in under two weeks, with a clear recommendation and a roadmap.</em></a>
-      <a class="off h" href="services.html#offers"><span>02 · Advise</span><b>Helm</b><em>Senior counsel to the CEO, CIO and board while your team and partners deliver, and the governance rhythm that keeps value coming after go-live.</em></a>
-      <a class="off r" href="services.html#offers"><span>03 · Lead the change</span><b>Refit</b><em>When you want us to run it: senior, hands-on leadership that lands the change through the three practices.</em></a>
+      <a class="off" href="services.html#offers"><span>01 · Diagnose</span><b>Sounding</b><em>The Vertex Diagnostic. A fixed-fee read in under two weeks, with a clear recommendation and a roadmap.</em></a>
+      <a class="off" href="services.html#offers"><span>02 · Advise</span><b>Helm</b><em>Senior counsel to the CEO, CIO and board while your team and partners deliver, and the governance rhythm that keeps value coming after go-live.</em></a>
+      <a class="off" href="services.html#offers"><span>03 · Lead the change</span><b>Refit</b><em>When you want us to run it: senior, hands-on leadership that lands the change through the three practices.</em></a>
+      <div class="ph"><span class="dot">i</span><b>Discover · Blueprint · Activate</b><p>Where you are on the maturity curve, what's blocking the next stage, and what success will be measured against.</p></div>
+      <div class="ph"><span class="dot">ii</span><b>Automate · Perform · Evolve</b><p>Delivery at pace, governed from day one. Every stage has an output and every service an owner.</p></div>
+      <div class="ph"><span class="dot">iii</span><b>Align · Orchestrate</b><p>Engaged beyond go-live until the value is evidenced, reported to the board and still improving.</p></div>
     </div>
   </div>
 </section>'''

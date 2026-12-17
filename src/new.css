@@ -154,7 +154,6 @@
   .stack-offers a:hover{border-color:var(--brass)}
   .stack-offers span{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);font-weight:600}
   .stack-offers b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;color:var(--navy);margin-top:8px}
-  .stack-offers b::before{content:"Stemson ";color:var(--slate);font-size:.62em}
   .stack-offers small{display:block;font-size:14.5px;color:var(--slate);margin-top:4px}
   .stack-base{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;background:var(--navy);color:var(--off);padding:30px 32px;text-decoration:none;border-top:3px solid var(--brass)}
   .stack-base b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(20px,2vw,26px);margin-top:10px}

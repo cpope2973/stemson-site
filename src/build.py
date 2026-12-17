@@ -9,7 +9,7 @@ r = lambda n: (SRC / n).read_text()
 SITE = "https://cpope2973.github.io/stemson-site/"
 EMAIL = "hello@stemson.works"
 
-NAV = [("vertex.html", "Vertex Framework"), ("services.html", "Services"),
+NAV = [("services.html", "Services"), ("vertex.html", "Vertex Framework"),
        ("gcc.html", "GCC &amp; Middle East"), ("proof.html", "Proof"),
        ("about.html", "About"), ("insights.html", "Insights")]
 
@@ -57,7 +57,7 @@ FOOTER = f'''<footer>
         <div class="tagline">We've sat in the chair.</div>
       </div>
       <div class="foot-links">
-        <ul><h5>Stemson</h5><li><a href="vertex.html">Vertex Framework™</a></li><li><a href="services.html">Services</a></li><li><a href="proof.html">Proof</a></li><li><a href="about.html">About</a></li></ul>
+        <ul><h5>Stemson</h5><li><a href="services.html">Services</a></li><li><a href="vertex.html">Vertex Framework™</a></li><li><a href="proof.html">Proof</a></li><li><a href="about.html">About</a></li></ul>
         <ul><h5>Where we work</h5><li><a href="index.html#regions">UK &amp; Europe</a></li><li><a href="gcc.html">GCC &amp; Middle East</a></li><li><a href="insights.html">Insights</a></li></ul>
         <ul><h5>Connect</h5><li><a href="partners.html">Partners</a></li><li><a href="giving-back.html">Giving back</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.linkedin.com/company/stemson" target="_blank" rel="noopener">LinkedIn</a></li></ul>
       </div>

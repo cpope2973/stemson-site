@@ -13,3 +13,11 @@
       els.forEach(function(el){io.observe(el)});
     } else { els.forEach(function(el){el.classList.add('in')}); }
   })();
+
+// Consistent spacing: when two neighbouring sections share a background colour,
+// drop the second one's top padding so the gap is one standard section space, not two.
+(function(){
+  var bg=function(e){var c=getComputedStyle(e).backgroundColor;return c==='rgba(0, 0, 0, 0)'||c==='transparent'?'rgb(255, 255, 255)':c;};
+  var s=document.querySelectorAll('main > section');
+  for(var i=1;i<s.length;i++){ if(bg(s[i-1])===bg(s[i])) s[i].style.paddingTop='0px'; }
+})();

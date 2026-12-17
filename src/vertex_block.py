@@ -114,7 +114,7 @@ offers_v = (r("old_offers.html")
 
 services = (hero("Services", 'Diagnose. Advise. <em class="brass">Lead the change.</em>',
                  "Three ways to work with us, in the order most clients use them, all built on the Vertex Framework™. Start small with a Sounding, and go further only when the evidence says it's worth it.")
-            + offers_v.replace('<section class="offers" id="offers">', '<section class="offers" id="offers" style="padding-top:96px">')
+            + re.sub(r'<div class="section-head[^"]*">[\s\S]*?</p>\s*</div>', '', offers_v.replace('<section class="offers" id="offers">', '<section class="offers" id="offers" style="padding-top:96px">'), count=1)
             + focus + r("old_who.html") + cta())
 
 framework_band = '''<section id="framework" class="alt">

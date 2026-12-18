@@ -18,9 +18,10 @@
   /* Region split */
   .regions{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line)}
   .region{padding:44px 40px;display:flex;flex-direction:column}
-  .region+.region{border-left:1px solid var(--line);background:var(--navy);color:var(--off)}
-  .region+.region h3{color:var(--off)}
-  .region+.region p,.region+.region li{color:rgba(242,239,233,.76)}
+  .region+.region{border-left:1px solid var(--line)}
+  .region-dark{background:var(--navy);color:var(--off)}
+  .region.region-dark h3{color:var(--off)}
+  .region.region-dark p,.region.region-dark li{color:rgba(242,239,233,.76)}
   .region .eyebrow{margin-bottom:14px}
   .region h3{font-size:30px;margin-bottom:14px}
   .region p{color:var(--slate)}

@@ -155,19 +155,19 @@ regions = f'''<section id="regions" class="alt">
     {head("Where we work", "Two markets. The same stubborn problem.",
           "Whether the platform went live in London or Riyadh, the pattern is the same: the technology works, the outcome doesn't. What differs is the pressure behind it.")}
     <div class="regions reveal">
+      <div class="region region-dark">
+        <div class="eyebrow">GCC &amp; Middle East</div>
+        <h3>Big ambition. Fast regulation. Thin operating models.</h3>
+        <p>National transformation agendas are moving faster than the delivery models meant to land them.</p>
+        <ul><li>Platforms bought ahead of the operating model to run them</li><li>AI already in production, without clear ownership</li><li>Data protection and AI rules moving from guidance to audit</li><li>Programmes that end at go-live, where the value should start</li></ul>
+        <a class="more" href="gcc.html">Stemson in the GCC →</a>
+      </div>
       <div class="region">
         <div class="eyebrow">UK &amp; Europe</div>
         <h3>Mature estates. Tighter budgets. Louder questions.</h3>
         <p>Platforms that have been live for years, with costs that keep climbing and benefits nobody can quite point to.</p>
         <ul><li>The replace-or-fix debate, usually at renewal time</li><li>A new CIO inheriting someone else's programme</li><li>Partners paid for effort, not outcomes</li><li>Boards and investors asking what they actually got</li></ul>
         <a class="more" href="uk-europe.html">Stemson in the UK &amp; Europe →</a>
-      </div>
-      <div class="region">
-        <div class="eyebrow">GCC &amp; Middle East</div>
-        <h3>Big ambition. Fast regulation. Thin operating models.</h3>
-        <p>National transformation agendas are moving faster than the delivery models meant to land them.</p>
-        <ul><li>Platforms bought ahead of the operating model to run them</li><li>AI already in production, without clear ownership</li><li>Data protection and AI rules moving from guidance to audit</li><li>Programmes that end at go-live, where the value should start</li></ul>
-        <a class="more" href="gcc.html">Stemson in the GCC →</a>
       </div>
     </div>
   </div>

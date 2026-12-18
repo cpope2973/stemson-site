@@ -58,11 +58,11 @@ FOOTER = f'''<footer>
       </div>
       <div class="foot-links">
         <ul><h5>Stemson</h5><li><a href="services.html">Services</a></li><li><a href="vertex.html">Vertex Framework™</a></li><li><a href="proof.html">Proof</a></li><li><a href="about.html">About</a></li></ul>
-        <ul><h5>Where we work</h5><li><a href="where-we-work.html">UK &amp; Europe</a></li><li><a href="gcc.html">GCC &amp; Middle East</a></li><li><a href="insights.html">Insights</a></li></ul>
+        <ul><h5>Where we work</h5><li><a href="gcc.html">GCC &amp; Middle East</a></li><li><a href="where-we-work.html">UK &amp; Europe</a></li><li><a href="insights.html">Insights</a></li></ul>
         <ul><h5>Connect</h5><li><a href="partners.html">Partners</a></li><li><a href="giving-back.html">Giving back</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.linkedin.com/company/stemson" target="_blank" rel="noopener">LinkedIn</a></li></ul>
       </div>
     </div>
-    <div class="legal"><span>© 2027 Stemson. [Registered company details] · Vertex Framework™ is a trademark of Stemson.</span><span>UK · EMEA · GCC</span></div>
+    <div class="legal"><span>© 2027 Stemson. [Registered company details] · Vertex Framework™ is a trademark of Stemson.</span><span>GCC · UK · EMEA</span></div>
   </div>
 </footer>'''
 
@@ -146,9 +146,9 @@ def head(eyebrow, h2, p):
 # ------------------------------------------------------------------ HOME
 home_hero = r("old_hero.html").replace(
     'ServiceNow &amp; enterprise platforms · EMEA &amp; GCC',
-    'Transformation leadership · UK, EMEA &amp; the GCC').replace(
+    'Transformation leadership · GCC, UK &amp; EMEA').replace(
     '<a class="btn btn-ghost" href="#insight">Why isn\'t it landing?</a>',
-    '<a class="btn btn-ghost" href="gcc.html">Working in the GCC?</a>')
+    '<a class="btn btn-ghost" href="where-we-work.html">Where we work</a>')
 
 regions = f'''<section id="regions" class="alt">
   <div class="wrap">
@@ -191,8 +191,8 @@ proof_strip = '''<section id="proof-strip">
 
 exec((SRC / "vertex_block.py").read_text())
 home = home_hero + r("old_problem.html") + framework_band + offers_v + proof_strip + cta()
-where = (hero("Where we work", 'UK, Europe <em class="brass">and the Gulf.</em>',
-              "We work wherever leaders are carrying a technology programme that hasn't delivered yet. Most of our work is in the UK, wider EMEA and the GCC, and the same Vertex Framework™ runs underneath all of it.")
+where = (hero("Where we work", 'The GCC, UK <em class="brass">and wider EMEA.</em>',
+              "We work wherever leaders are carrying a technology programme that hasn't delivered yet. Most of our work is in the GCC, UK and wider EMEA, and the same Vertex Framework™ runs underneath all of it.")
          + regions.replace('<section id="regions" class="alt">', '<section id="regions">').replace('<div class="eyebrow">Where we work</div>', '<div class="eyebrow">Two markets</div>', 1) + cta())
 
 # ------------------------------------------------------------------ GCC
@@ -310,7 +310,7 @@ traits = '''<section id="traits">
       <div class="trait"><h3>Direct. <em>Not blunt.</em></h3><p>We say what's true, including what you'd rather not hear, and we say it with care.</p></div>
       <div class="trait"><h3>Senior. <em>Not distant.</em></h3><p>Experienced leaders who roll their sleeves up, not partners who appear at the readout.</p></div>
       <div class="trait"><h3>Independent. <em>Not detached.</em></h3><p>No build to sell, so our advice is on your side. But we care about the result as if it were ours.</p></div>
-      <div class="trait"><h3>Rooted. <em>Not parochial.</em></h3><p>Built on experience in the UK, Europe and the Gulf, and honest about what travels and what doesn't.</p></div>
+      <div class="trait"><h3>Rooted. <em>Not parochial.</em></h3><p>Built on experience in the GCC, UK and wider EMEA, and honest about what travels and what doesn't.</p></div>
     </div>
   </div>
 </section>'''
@@ -345,10 +345,10 @@ partners_body = body_of("partners").replace(
 
 PAGES = [
     ("index.html", "Stemson — We've sat in the chair",
-     "Stemson turns technology investment into business outcomes that are adopted, owned and run well. Transformation leadership and C-suite advisory across the UK, EMEA and the GCC.", home),
+     "Stemson turns technology investment into business outcomes that are adopted, owned and run well. Transformation leadership and C-suite advisory across the GCC, UK and wider EMEA.", home),
     ("vertex.html", "The Vertex Framework™ — Stemson", "The Vertex Framework™: Stemson's governed method for turning technology investment into measurable outcomes. Three practices, a five-stage maturity model, and accountability beyond go-live.", vertex),
     ("services.html", "Services — Stemson", "Stemson Sounding, Helm and Refit: diagnose, advise and lead the change. Plus focused Soundings on AI governance, data and partner spend.", services),
-    ("where-we-work.html", "Where we work — Stemson", "Stemson works across the UK, Europe and the GCC: the same stubborn problem in two very different markets.", where),
+    ("where-we-work.html", "Where we work — Stemson", "Stemson works across the GCC, UK and wider EMEA: the same stubborn problem in two very different markets.", where),
     ("gcc.html", "GCC & Middle East — Stemson", "Transformation leadership for the Gulf: closing the gap between national ambition, AI and data regulation, and platform value.", gcc),
     ("proof.html", "Proof — Stemson", "Real stories from programmes we've led, owned and rescued.", proof),
     ("about.html", "About — Stemson", "Why Stemson, how we show up, the story behind our name and the people you'll work with.", about),

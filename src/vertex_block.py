@@ -74,7 +74,7 @@ rhythm = '''<section id="rhythm">
       <p>Every engagement moves through the same three phases. Our three offers map onto them, so you can start small and go only as far as the evidence says is worth it.</p>
     </div>
     <div class="rhythm reveal">
-      <a class="off" href="services.html#offers"><span>01 · Diagnose</span><b>Sounding</b><em>The Vertex Diagnostic. A fixed-fee read in under two weeks, with a clear recommendation and a roadmap.</em></a>
+      <a class="off" href="services.html#offers"><span>01 · Diagnose</span><b>Sounding</b><em>The Vertex Diagnostic. A clear read in under two weeks, with a recommendation and a roadmap.</em></a>
       <a class="off" href="services.html#offers"><span>02 · Advise</span><b>Helm</b><em>Senior counsel to the CEO, CIO and board while your team and partners deliver, and the governance rhythm that keeps value coming after go-live.</em></a>
       <a class="off" href="services.html#offers"><span>03 · Lead the change</span><b>Refit</b><em>When you want us to run it: senior, hands-on leadership that lands the change through the three practices.</em></a>
       <div class="ph"><span class="dot">i</span><b>Architect · Discover · Blueprint</b><p>We establish where you sit on the maturity curve, what's blocking the next stage and how success will be measured, before anything is scoped.</p></div>
@@ -94,7 +94,7 @@ focus = '''<section id="focus" class="alt">
   <div class="wrap">
     <div class="section-head reveal">
       <div><div class="eyebrow">Focused Soundings</div><h2 style="margin-top:16px">Got a specific question? Point the Sounding at one practice.</h2></div>
-      <p>Same Vertex Diagnostic, same fixed fee, same senior people, aimed at the practice that matters most to you right now. Each ends with a clear verdict and the next step.</p>
+      <p>Same Vertex Diagnostic, same senior people, aimed at the practice that matters most to you right now. Each ends with a clear verdict and the next step.</p>
     </div>
     <div class="cards c4 reveal">
       <div class="card"><div class="k">Execution Excellence</div><h3>Replace, fix, or reset the partner?</h3><p>Before a renewal, a replacement case or another year of rising partner spend.</p><ul><li>What's really driving cost and frustration</li><li>Whether you pay for effort or outcomes</li><li>An answer the board can act on</li></ul></div>

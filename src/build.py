@@ -120,7 +120,7 @@ def hero(eyebrow, h1, lead, extra=""):
 
 def cta(eyebrow="Start with a Sounding",
         h2="In under two weeks, we'll tell you why the value isn't landing, and what to change first.",
-        lead="Fixed fee. Senior people. A clear recommendation you can take to the board, whether or not you work with us afterwards."):
+        lead="Senior people. A clear recommendation you can take to the board, whether or not you work with us afterwards."):
     return f'''<section class="contact" id="contact">
   <svg class="bg-art" viewBox="0 0 520 360" fill="none" aria-hidden="true">
     <path d="M220 340C300 310 380 200 420 20" stroke="#F2EFE9" stroke-opacity=".5" stroke-width="10" stroke-linecap="round"/>
@@ -285,7 +285,7 @@ gcc = (hero("GCC &amp; the Middle East", 'Big ambition. <em class="brass">Real a
             '<div class="ctas" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:34px"><a class="btn btn-brass" href="contact.html">Talk to us <span class="arrow">→</span></a><a class="btn btn-ghost" href="#regulation">The regulatory picture</a></div>')
        + gcc_stats + gcc_regs + gcc_qs + gcc_sectors + gcc_how
        + cta("Start with a Sounding", "Find out where you sit on the Vertex maturity curve, in under two weeks.",
-             "A fixed-fee read on ownership, data and AI governance, and what to change first. Senior people, a clear recommendation, whether or not you work with us afterwards."))
+             "A clear read on ownership, data and AI governance, and what to change first. Senior people, a clear recommendation, whether or not you work with us afterwards."))
 
 # ------------------------------------------------------------------ PROOF
 proof_sec = r("old_proof.html").replace('<section id="proof" style="padding-top:0">', '<section id="proof">')

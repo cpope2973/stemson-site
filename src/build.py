@@ -10,7 +10,7 @@ SITE = "https://cpope2973.github.io/stemson-site/"
 EMAIL = "hello@stemson.works"
 
 NAV = [("services.html", "Services"), ("vertex.html", "Vertex Framework"),
-       ("gcc.html", "GCC &amp; Middle East"), ("proof.html", "Proof"),
+       ("where-we-work.html", "Where we work"), ("proof.html", "Proof"),
        ("insights.html", "Insights"), ("about.html", "About")]
 
 # old single-page anchors -> new pages
@@ -58,7 +58,7 @@ FOOTER = f'''<footer>
       </div>
       <div class="foot-links">
         <ul><h5>Stemson</h5><li><a href="services.html">Services</a></li><li><a href="vertex.html">Vertex Framework™</a></li><li><a href="proof.html">Proof</a></li><li><a href="about.html">About</a></li></ul>
-        <ul><h5>Where we work</h5><li><a href="index.html#regions">UK &amp; Europe</a></li><li><a href="gcc.html">GCC &amp; Middle East</a></li><li><a href="insights.html">Insights</a></li></ul>
+        <ul><h5>Where we work</h5><li><a href="where-we-work.html">UK &amp; Europe</a></li><li><a href="gcc.html">GCC &amp; Middle East</a></li><li><a href="insights.html">Insights</a></li></ul>
         <ul><h5>Connect</h5><li><a href="partners.html">Partners</a></li><li><a href="giving-back.html">Giving back</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.linkedin.com/company/stemson" target="_blank" rel="noopener">LinkedIn</a></li></ul>
       </div>
     </div>
@@ -190,7 +190,10 @@ proof_strip = '''<section id="proof-strip">
 
 
 exec((SRC / "vertex_block.py").read_text())
-home = home_hero + r("old_problem.html") + framework_band + regions + offers_v + proof_strip + cta()
+home = home_hero + r("old_problem.html") + framework_band + offers_v + proof_strip + cta()
+where = (hero("Where we work", 'UK, Europe <em class="brass">and the Gulf.</em>',
+              "We work wherever leaders are carrying a technology programme that hasn't delivered yet. Most of our work is in the UK, wider EMEA and the GCC, and the same Vertex Framework™ runs underneath all of it.")
+         + regions.replace('<section id="regions" class="alt">', '<section id="regions">').replace('<div class="eyebrow">Where we work</div>', '<div class="eyebrow">Two markets</div>', 1) + cta())
 
 # ------------------------------------------------------------------ GCC
 gcc_stats = '''<section class="stat-band">
@@ -345,6 +348,7 @@ PAGES = [
      "Stemson turns technology investment into business outcomes that are adopted, owned and run well. Transformation leadership and C-suite advisory across the UK, EMEA and the GCC.", home),
     ("vertex.html", "The Vertex Framework™ — Stemson", "The Vertex Framework™: Stemson's governed method for turning technology investment into measurable outcomes. Three practices, a five-stage maturity model, and accountability beyond go-live.", vertex),
     ("services.html", "Services — Stemson", "Stemson Sounding, Helm and Refit: diagnose, advise and lead the change. Plus focused Soundings on AI governance, data and partner spend.", services),
+    ("where-we-work.html", "Where we work — Stemson", "Stemson works across the UK, Europe and the GCC: the same stubborn problem in two very different markets.", where),
     ("gcc.html", "GCC & Middle East — Stemson", "Transformation leadership for the Gulf: closing the gap between national ambition, AI and data regulation, and platform value.", gcc),
     ("proof.html", "Proof — Stemson", "Real stories from programmes we've led, owned and rescued.", proof),
     ("about.html", "About — Stemson", "Why Stemson, how we show up, the story behind our name and the people you'll work with.", about),
@@ -354,6 +358,8 @@ PAGES = [
     ("contact.html", "Talk to us — Stemson", "Tell us what's going on. We reply within one working day.", body_of("contact"), r("old_contact_scripts.html")),
 ]
 
+ACTIVE = {"gcc.html": "where-we-work.html"}
+
 if __name__ == "__main__":
     (ROOT / "assets").mkdir(exist_ok=True)
     (ROOT / "assets/site.css").write_text(r("base.css") + "\n" + r("new.css"))
@@ -361,5 +367,5 @@ if __name__ == "__main__":
     for p in PAGES:
         fname, title, desc, body = p[:4]
         js = p[4] if len(p) > 4 else ""
-        (ROOT / fname).write_text(page(fname, title, desc, body, extra_js=js))
+        (ROOT / fname).write_text(page(fname, title, desc, body, active=ACTIVE.get(fname), extra_js=js))
         print("built", fname)
